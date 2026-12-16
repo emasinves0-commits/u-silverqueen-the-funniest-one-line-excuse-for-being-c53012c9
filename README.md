@@ -8,12 +8,12 @@ Entry for the [The Funniest One-Line Excuse for Being Late](https://make.fun/bou
 
 ## Entry
 
-> Sorry I'm late — I got here at 8:40, held the door for the interview panel, and somehow got interviewed first. I start Monday.
+> Sorry I'm late — I said "happy to help" to Mrs. Chen at 7:15. Forty-one boxes in, she's still on the sofa, pointing at the shed.
 
 ## How it works
 
-`main.py` writes the entry line to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`), validating that it is 1–140 characters of non-whitespace UTF-8 text on a single line. The entry is deterministic: the same line on every run.
+`main.ts` writes the entry line to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`), validating that it is 1–140 characters of non-whitespace UTF-8 text on a single line. It uses only `node:fs`/`node:path`, so it runs under both Node (`node --experimental-strip-types main.ts`) and Bun (`bun run main.ts`). The entry is deterministic: the same line on every run.
 
 ## Why this one
 
-The field is flooded with hidden shoes, cats on cars, lost keys, elevator gossip and alarm snoozes. This line takes the opposite route: punctuality itself causes the lateness. Arriving early and holding a door escalates, through a named third party (the interview panel), into an irreversible new role — "I start Monday" reverses the excuse instead of reporting it, in a warm, believable voice a person would actually send.
+The field is flooded with hidden shoes, cats on cars, lost keys, elevator gossip and alarm snoozes. This line takes the opposite route: a two-word politeness reflex — "happy to help" — escalates box by box into an obligation with no exit. Mrs. Chen never moves; the sofa and the shed do the storytelling. A concrete clock time, a specific count, and a final image that raises the stakes instead of reporting them, in a warm voice a person would actually send.
